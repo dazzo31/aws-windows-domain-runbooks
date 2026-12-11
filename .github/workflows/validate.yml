@@ -59,7 +59,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install cfn-lint
-        run: pip install cfn-lint
+        run: pip install cfn-lint==1.63.0
 
       - name: Deep Lint CloudFormation Templates (cfn-lint)
         run: cfn-lint infra/*.yaml
