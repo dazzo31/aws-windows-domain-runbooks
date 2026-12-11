@@ -49,12 +49,12 @@ Parameters:
 
   ReplicationRoleArn:
     Type: String
-    Default: ""
+    Default: "arn:aws:iam::123456789012:role/wuu-replication-role"
     Description: IAM Role ARN permitted to replicate objects across regions.
 
   ReplicationDestinationBucketArn:
     Type: String
-    Default: ""
+    Default: "arn:aws:s3:::wuu-artifacts-replica-placeholder"
     Description: Destination S3 Bucket ARN in replica disaster recovery region.
 
 Conditions:
